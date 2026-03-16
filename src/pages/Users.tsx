@@ -1,5 +1,5 @@
 import React from 'react';
-import { Card, Button, Badge, Avatar, Modal, Dropdown, DropdownItem } from '../components/UI';
+import { Card, Button, Badge, Avatar, Modal, Dropdown, DropdownItem, Select } from '../components/UI';
 import { MOCK_USERS } from '../constants';
 import { Plus, Search, Filter, MoreVertical, Mail, Shield, UserX, Edit2 } from 'lucide-react';
 import { motion } from 'motion/react';
@@ -156,20 +156,20 @@ export const UsersPage = () => {
           <div className="grid grid-cols-2 gap-4">
             <div className="space-y-2">
               <label className="text-xs font-bold text-neutral-500 uppercase tracking-wider">Role</label>
-              <select className="input-field">
+              <Select className="input-field">
                 <option value="member">Member</option>
                 <option value="manager">Manager</option>
                 <option value="admin">Admin</option>
                 <option value="guest">Guest</option>
-              </select>
+              </Select>
             </div>
             <div className="space-y-2">
               <label className="text-xs font-bold text-neutral-500 uppercase tracking-wider">Department</label>
-              <select className="input-field">
+              <Select className="input-field">
                 <option value="d1">Product Design</option>
                 <option value="d2">Engineering</option>
                 <option value="d3">Marketing</option>
-              </select>
+              </Select>
             </div>
           </div>
           <div className="space-y-2">

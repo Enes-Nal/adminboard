@@ -28,7 +28,7 @@ export const Inbox = () => {
               <div className="flex items-start gap-4">
                 <div className={cn(
                   "w-10 h-10 rounded-xl flex items-center justify-center shrink-0",
-                  notif.type === 'comment' ? 'bg-brand-orange/10 text-brand-orange' :
+                  notif.type === 'comment' ? 'bg-neutral-200 text-neutral-900' :
                   notif.type === 'task' ? 'bg-brand-purple/10 text-brand-purple' :
                   'bg-neutral-100 text-neutral-500'
                 )}>

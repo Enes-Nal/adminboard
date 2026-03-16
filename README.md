@@ -1,20 +1,45 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# ProjectFlow Dashboard
 
-# Run and deploy your AI Studio app
+This app is now wired to Supabase for:
 
-This contains everything you need to run your app locally.
+- Email/password authentication
+- Profiles, departments, projects, tasks, comments, notifications, and activity
+- File uploads through Supabase Storage
+- Workspace settings persisted in the database
 
-View your app in AI Studio: https://ai.studio/apps/a005e9ce-6b04-4e3c-9f7a-3f2fa7b06c63
-
-## Run Locally
-
-**Prerequisites:**  Node.js
-
+## Local setup
 
 1. Install dependencies:
    `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
+2. Copy `.env.example` to `.env` and set:
+   `NEXT_PUBLIC_SUPABASE_URL`
+   `NEXT_PUBLIC_SUPABASE_ANON_KEY`
+3. In the Supabase SQL editor, run:
+   `supabase/schema.sql`
+4. Start the app:
    `npm run dev`
+
+## Production build
+
+Run:
+
+`npm run build`
+
+The app outputs a static Vite bundle in `dist/`.
+
+## Deployment
+
+This frontend can be deployed to any static host that supports environment variables, including Vercel, Netlify, Cloudflare Pages, or Supabase Hosting.
+
+Required runtime variables:
+
+- `NEXT_PUBLIC_SUPABASE_URL`
+- `NEXT_PUBLIC_SUPABASE_ANON_KEY`
+
+Do not expose `SUPABASE_SERVICE_ROLE_KEY` or any other secret key in the frontend.
+
+## Notes
+
+- The schema enables authenticated CRUD across the workspace tables.
+- The `documents` storage bucket is created by the SQL script.
+- If email confirmation is enabled in Supabase Auth, new users must confirm their email before signing in.

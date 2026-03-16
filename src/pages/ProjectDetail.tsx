@@ -155,7 +155,7 @@ export const ProjectDetail = () => {
                         <div className={cn(
                           "w-2 h-2 rounded-full",
                           task.priority === 'urgent' ? 'bg-error-text' : 
-                          task.priority === 'high' ? 'bg-brand-orange' : 'bg-brand-green'
+                          task.priority === 'high' ? 'bg-neutral-900' : 'bg-brand-green'
                         )} />
                         <div>
                           <h4 className="font-bold text-sm group-hover:text-brand-purple transition-colors">{task.title}</h4>

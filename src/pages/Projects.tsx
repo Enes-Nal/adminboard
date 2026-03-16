@@ -1,7 +1,7 @@
 import React from 'react';
-import { Card, Button, Badge, Avatar, Modal, Dropdown, DropdownItem } from '../components/UI';
+import { Card, Button, Badge, Avatar, Modal, Dropdown, DropdownItem, Select, DateInput } from '../components/UI';
 import { MOCK_PROJECTS, MOCK_USERS } from '../constants';
-import { Plus, Filter, LayoutGrid, List, Search, MoreVertical, CheckSquare, Edit2, Trash2, ExternalLink, Calendar, Users, Tag, X } from 'lucide-react';
+import { Plus, Filter, LayoutGrid, List, Search, MoreVertical, CheckSquare, Edit2, Trash2, ExternalLink, Users, Tag, X } from 'lucide-react';
 import { motion } from 'motion/react';
 import { cn } from '../lib/utils';
 import { useNavigate } from 'react-router-dom';
@@ -155,22 +155,16 @@ export const Projects = () => {
           <div className="grid grid-cols-2 gap-4">
             <div className="space-y-2">
               <label className="text-xs font-bold text-neutral-500 uppercase tracking-wider">Department</label>
-              <select className="w-full bg-neutral-0 border border-neutral-200 rounded-md px-4 py-2.5 text-sm focus:ring-2 focus:ring-brand-purple/20 transition-all outline-none">
+              <Select className="w-full rounded-md px-4 py-2.5 text-sm">
                 <option>Engineering</option>
                 <option>Design</option>
                 <option>Marketing</option>
                 <option>Sales</option>
-              </select>
+              </Select>
             </div>
             <div className="space-y-2">
               <label className="text-xs font-bold text-neutral-500 uppercase tracking-wider">Deadline</label>
-              <div className="relative">
-                <Calendar className="absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-neutral-400" />
-                <input 
-                  type="date" 
-                  className="w-full bg-neutral-0 border border-neutral-200 rounded-md pl-10 pr-4 py-2.5 text-sm focus:ring-2 focus:ring-brand-purple/20 transition-all outline-none"
-                />
-              </div>
+              <DateInput className="rounded-md" />
             </div>
           </div>
 

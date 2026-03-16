@@ -15,7 +15,7 @@ import { cn } from '../lib/utils';
 
 const TIMELINE_EVENTS = [
   { id: 1, type: 'task_created', user: MOCK_USERS[0], target: 'Design System Audit', time: '2 hours ago', icon: PlusCircle, color: 'text-brand-purple' },
-  { id: 2, type: 'comment_added', user: MOCK_USERS[1], target: 'Mobile App V2', time: '4 hours ago', icon: MessageSquare, color: 'text-brand-orange' },
+  { id: 2, type: 'comment_added', user: MOCK_USERS[1], target: 'Mobile App V2', time: '4 hours ago', icon: MessageSquare, color: 'text-neutral-900' },
   { id: 3, type: 'file_uploaded', user: MOCK_USERS[2], target: 'Brand_Guidelines.pdf', time: 'Yesterday', icon: FileUp, color: 'text-brand-green' },
   { id: 4, type: 'user_assigned', user: MOCK_USERS[0], target: 'Jordan Smith', time: 'Yesterday', icon: UserPlus, color: 'text-neutral-900' },
   { id: 5, type: 'task_completed', user: MOCK_USERS[3], target: 'Fix Navigation Bug', time: '2 days ago', icon: CheckCircle2, color: 'text-success-text' },

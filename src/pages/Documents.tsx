@@ -1,5 +1,5 @@
 import React from 'react';
-import { Card, Button, Badge, Avatar, Modal, Dropdown, DropdownItem } from '../components/UI';
+import { Card, Button, Badge, Avatar, Modal, Dropdown, DropdownItem, Select } from '../components/UI';
 import { Plus, FileText, Image as ImageIcon, FileCode, MoreVertical, Search, Filter, Download, Trash2, Edit2, ExternalLink } from 'lucide-react';
 import { motion } from 'motion/react';
 import { cn } from '../lib/utils';
@@ -57,7 +57,7 @@ export const Documents = () => {
                 <div className="w-10 h-10 rounded-lg bg-neutral-100 flex items-center justify-center">
                   {file.type === 'pdf' && <FileText className="w-5 h-5 text-error-text" />}
                   {file.type === 'image' && <ImageIcon className="w-5 h-5 text-brand-purple" />}
-                  {file.type === 'doc' && <FileText className="w-5 h-5 text-brand-orange" />}
+                  {file.type === 'doc' && <FileText className="w-5 h-5 text-neutral-900" />}
                   {file.type === 'code' && <FileCode className="w-5 h-5 text-brand-green" />}
                 </div>
                 <div className="flex gap-1">
@@ -107,11 +107,11 @@ export const Documents = () => {
           </div>
           <div className="space-y-2">
             <label className="text-xs font-bold text-neutral-500 uppercase tracking-wider">Project Association</label>
-            <select className="input-field">
+            <Select className="input-field">
               <option value="">No Project (General)</option>
               <option value="p1">Aether UI Kit</option>
               <option value="p2">Mobile App V2</option>
-            </select>
+            </Select>
           </div>
         </div>
       </Modal>

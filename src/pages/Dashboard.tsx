@@ -1,5 +1,5 @@
 import React from 'react';
-import { Card, Button, Badge, Avatar } from '../components/UI';
+import { Card, Button, Badge, Avatar, Select } from '../components/UI';
 import { MOCK_PROJECTS, MOCK_TASKS, MOCK_USERS } from '../constants';
 import { 
   Briefcase, 
@@ -82,10 +82,10 @@ export const Dashboard = () => {
         <Card className="lg:col-span-2 flex flex-col h-[400px]">
           <div className="flex items-center justify-between mb-6">
             <h3 className="text-lg font-bold">Task Productivity</h3>
-            <select className="text-xs font-bold bg-neutral-100 border-none rounded-md px-2 py-1 outline-none">
+            <Select className="min-w-36 border-none bg-neutral-100 px-2 py-1 text-xs font-bold shadow-none">
               <option>Last 7 Days</option>
               <option>Last 30 Days</option>
-            </select>
+            </Select>
           </div>
           <div className="flex-1 w-full">
             <ResponsiveContainer width="100%" height="100%">
@@ -202,7 +202,7 @@ export const Dashboard = () => {
                     <div className={cn(
                       "w-2 h-2 rounded-full",
                       task.priority === 'urgent' ? 'bg-error-text' : 
-                      task.priority === 'high' ? 'bg-brand-orange' : 'bg-brand-green'
+                      task.priority === 'high' ? 'bg-neutral-900' : 'bg-brand-green'
                     )} />
                     <h4 className="text-sm font-bold truncate max-w-[200px]">{task.title}</h4>
                   </div>

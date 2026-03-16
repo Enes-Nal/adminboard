@@ -1,5 +1,5 @@
 import React from 'react';
-import { Card, Button, Badge, Avatar, Modal, Dropdown, DropdownItem } from '../components/UI';
+import { Card, Button, Badge, Avatar, Modal, Dropdown, DropdownItem, Select } from '../components/UI';
 import { MOCK_DEPARTMENTS, MOCK_USERS } from '../constants';
 import { Plus, Users, Briefcase, MoreHorizontal, Search, Edit2, Trash2, UserPlus, Settings, X, Palette } from 'lucide-react';
 import { motion } from 'motion/react';
@@ -123,12 +123,12 @@ export const Departments = () => {
 
           <div className="space-y-2">
             <label className="text-xs font-bold text-neutral-500 uppercase tracking-wider">Department Manager</label>
-            <select className="w-full bg-neutral-0 border border-neutral-200 rounded-md px-4 py-2.5 text-sm focus:ring-2 focus:ring-brand-purple/20 transition-all outline-none">
+            <Select className="w-full rounded-md px-4 py-2.5 text-sm">
               <option value="">Select a manager</option>
               {MOCK_USERS.map(user => (
                 <option key={user.id} value={user.id}>{user.name}</option>
               ))}
-            </select>
+            </Select>
           </div>
 
           <div className="space-y-2">

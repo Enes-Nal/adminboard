@@ -32,7 +32,7 @@ const getIcon = (type: string) => {
     case 'comment': return <MessageSquare className="w-4 h-4 text-brand-purple" />;
     case 'upload': return <Upload className="w-4 h-4 text-brand-green" />;
     case 'complete': return <CheckCircle2 className="w-4 h-4 text-success-text" />;
-    case 'create': return <PlusCircle className="w-4 h-4 text-brand-orange" />;
+    case 'create': return <PlusCircle className="w-4 h-4 text-neutral-900" />;
     case 'invite': return <UserPlus className="w-4 h-4 text-brand-purple" />;
     default: return <Clock className="w-4 h-4 text-neutral-400" />;
   }

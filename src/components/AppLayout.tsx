@@ -75,7 +75,7 @@ export const AppLayout = ({ children }: { children: React.ReactNode }) => {
                 {item.label}
               </div>
               {item.badge && (
-                <span className="bg-brand-orange text-neutral-0 text-[10px] font-bold px-1.5 py-0.5 rounded-full">
+                <span className="bg-neutral-900 text-neutral-0 text-[10px] font-bold px-1.5 py-0.5 rounded-full">
                   {item.badge}
                 </span>
               )}
@@ -107,7 +107,7 @@ export const AppLayout = ({ children }: { children: React.ReactNode }) => {
         <div className="flex items-center gap-4">
           <button className="relative text-neutral-500">
             <Bell className="w-5 h-5" />
-            <span className="absolute -top-1 -right-1 w-2 h-2 bg-brand-orange rounded-full border-2 border-neutral-0" />
+            <span className="absolute -top-1 -right-1 w-2 h-2 bg-neutral-900 rounded-full border-2 border-neutral-0" />
           </button>
           <Link to="/settings">
             <Avatar src={currentUser.avatar} name={currentUser.name} size="sm" />
@@ -271,9 +271,9 @@ export const AppLayout = ({ children }: { children: React.ReactNode }) => {
           </button>
           <button 
             onClick={() => setIsQuickActionOpen(false)}
-            className="flex flex-col items-center gap-3 p-6 rounded-2xl bg-brand-orange/5 text-brand-orange hover:bg-brand-orange/10 transition-all"
+            className="flex flex-col items-center gap-3 p-6 rounded-2xl bg-amber-500/5 text-amber-700 hover:bg-amber-500/10 transition-all"
           >
-            <div className="w-12 h-12 rounded-full bg-brand-orange/10 flex items-center justify-center">
+            <div className="w-12 h-12 rounded-full bg-amber-500/12 flex items-center justify-center">
               <Briefcase className="w-6 h-6" />
             </div>
             <span className="text-xs font-bold uppercase">New Project</span>
@@ -289,9 +289,9 @@ export const AppLayout = ({ children }: { children: React.ReactNode }) => {
           </button>
           <button 
             onClick={() => setIsQuickActionOpen(false)}
-            className="flex flex-col items-center gap-3 p-6 rounded-2xl bg-neutral-100 text-neutral-600 hover:bg-neutral-200 transition-all"
+            className="flex flex-col items-center gap-3 p-6 rounded-2xl bg-sky-500/5 text-sky-700 hover:bg-sky-500/10 transition-all"
           >
-            <div className="w-12 h-12 rounded-full bg-neutral-200 flex items-center justify-center">
+            <div className="w-12 h-12 rounded-full bg-sky-500/12 flex items-center justify-center">
               <FileText className="w-6 h-6" />
             </div>
             <span className="text-xs font-bold uppercase">Upload File</span>

@@ -1,5 +1,5 @@
 import React from 'react';
-import { Card, Button, Badge, Avatar, Modal, Dropdown, DropdownItem } from '../components/UI';
+import { Card, Button, Badge, Avatar, Modal, Dropdown, DropdownItem, Select, DateInput } from '../components/UI';
 import { MOCK_TASKS, MOCK_USERS, MOCK_PROJECTS } from '../constants';
 import { Plus, Filter, Search, Calendar, MoreHorizontal, MessageSquare, Paperclip, Edit2, Trash2, CheckCircle2 } from 'lucide-react';
 import { motion } from 'motion/react';
@@ -236,30 +236,30 @@ export const Tasks = () => {
           <div className="grid grid-cols-2 gap-4">
             <div className="space-y-2">
               <label className="text-xs font-bold text-neutral-500 uppercase tracking-wider">Project</label>
-              <select className="input-field">
+              <Select className="input-field">
                 {MOCK_PROJECTS.map(p => <option key={p.id} value={p.id}>{p.name}</option>)}
-              </select>
+              </Select>
             </div>
             <div className="space-y-2">
               <label className="text-xs font-bold text-neutral-500 uppercase tracking-wider">Priority</label>
-              <select className="input-field">
+              <Select className="input-field">
                 <option value="low">Low</option>
                 <option value="medium">Medium</option>
                 <option value="high">High</option>
                 <option value="urgent">Urgent</option>
-              </select>
+              </Select>
             </div>
           </div>
           <div className="grid grid-cols-2 gap-4">
             <div className="space-y-2">
               <label className="text-xs font-bold text-neutral-500 uppercase tracking-wider">Assignee</label>
-              <select className="input-field">
+              <Select className="input-field">
                 {MOCK_USERS.map(u => <option key={u.id} value={u.id}>{u.name}</option>)}
-              </select>
+              </Select>
             </div>
             <div className="space-y-2">
               <label className="text-xs font-bold text-neutral-500 uppercase tracking-wider">Due Date</label>
-              <input type="date" className="input-field" />
+              <DateInput />
             </div>
           </div>
         </div>
